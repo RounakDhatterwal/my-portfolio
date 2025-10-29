@@ -1,46 +1,61 @@
-import React from "react";
+import React, { useState } from "react";
+import { FaGithub, FaLinkedin, FaEnvelope, FaFileDownload } from "react-icons/fa";
 
-export default function Home() {
+const Home = () => {
+  const [showInfo, setShowInfo] = useState(null);
+
+  const handlePopup = (type) => {
+    if (showInfo === type) setShowInfo(null);
+    else setShowInfo(type);
+  };
+
   return (
-    <section id="home" className="hero-section">
-      <div className="hero-inner container">
+    <section className="hero-section" id="home">
+      <div className="hero-inner">
         <div className="hero-left">
-          <span className="subtitle">Welcome to my world</span>
-          <h1 className="hero-title">
-            Hi, I’m <span className="name">Rounak</span>
+          <h1 className="intro-title">
+            Hi, I am <span>Rounak<br />Dhatterwal</span>
           </h1>
+          <h2 className="sub-title">Welcome to my portfolio</h2>
+          <p className="role">
+            I am a <span className="highlight">Full Stack Developer</span>
+          </p>
+          <div className="hero-actions">
+            <a href="#projects" className="cta">View Projects</a>
+            <a href="#contact" className="cta ghost">Contact Me</a>
+            <br />
+            {/* Social Icons */}
+            <div className="social-icons">
+              <FaGithub onClick={() => window.open("https://github.com/RounakDhatterwal", "_blank")} title="GitHub" />
+              <FaLinkedin onClick={() => window.open("https://www.linkedin.com/in/rounak-dhatterwal/", "_blank")} title="LinkedIn" />
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=rounakdhatterwal43215@gmail.com&su=Portfolio%20Contact&body=Hi%20Rounak,"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <FaEnvelope title="Email" />
+              </a>
 
-          <div className="role-rotate">
-            <span className="static">I am a</span>
-            <div className="rotator">
-              <div>Full Stack Developer</div>
-              <div>Back-End Developer</div>
-              <div>Java & Spring Dev</div>
+              <FaFileDownload onClick={() => window.open("/Rounak-Dhatterwal-Resume.pdf", "_blank")} title="Download Resume" />
             </div>
           </div>
 
-          <p className="hero-desc">
-            Passionate Full-Stack Developer with experience in building scalable web apps using HTML, CSS, JavaScript, Java, Spring Boot and relational databases.
-          </p>
-
-          <div className="hero-actions">
-            <a className="cta" href="#portfolio">View Projects</a>
-            <a className="cta ghost" href="/Rounak-Dhatterwal-Resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
-          </div>
-
-          <div className="hero-social">
-            <span>find me</span>
-            <a href="https://github.com/RounakDhatterwal" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/rounak-dhatterwal/" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
+          {/* Pop-up Info */}
+          {showInfo === "email" && (
+            <div className="popup-box">
+              <p>Email: <a href="mailto:rounak@example.com">rounak@example.com</a></p>
+            </div>
+          )}
         </div>
 
         <div className="hero-right">
           <div className="avatar-wrap">
-            <img src="/images/Rounak.jpeg" alt="Rounak" className="avatar" />
+            <img src="/images/profile.png" alt="Rounak Dhatterwal" className="avatar" />
           </div>
         </div>
       </div>
     </section>
   );
-}
+};
+
+export default Home;

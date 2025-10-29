@@ -9,7 +9,7 @@ import Projects from "./components/Projects";
 import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-
+import About from "./components/AboutMe";
 
 
 function App() {
@@ -20,6 +20,7 @@ function App() {
       <Navbar />
       <main>
         <Home />
+        <About />
         <Skills />
         <Projects />
         <Certificates />

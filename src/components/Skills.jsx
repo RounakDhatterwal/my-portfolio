@@ -1,44 +1,40 @@
 import React from "react";
 
-export default function Skills() {
-  const skills = [
-    {
-      category: "Frontend",
-      items: ["HTML5", "CSS3", "JavaScript", "React.js", "Bootstrap", "Tailwind CSS"],
-    },
-    {
-      category: "Backend",
-      items: ["Java", "Spring Boot", "Node.js", "Express.js"],
-    },
-    {
-      category: "Database",
-      items: ["MySQL", "MongoDB", "Firebase"],
-    },
-    {
-      category: "Tools",
-      items: ["Git", "GitHub", "VS Code", "Postman", "Figma", "Canva"],
-    },
-  ];
+const skillsData = [
+  { name: "HTML5", image: "/images/html5.svg" },
+  { name: "CSS3", image: "/images/css.svg" },
+  { name: "JavaScript", image: "/images/javascript.svg" },
+  { name: "React", image: "/images/react.svg" },
+  { name: ".NET Core", image: "/images/dotnet.svg" },
+  { name: "React", image: "/images/react.svg" },
+  { name: "C#", image: "/images/c-sharp.png" },
+  { name: "SQL Server", image: "/images/sql-server.png" },
+  { name: "PostgreSQL", image: "/images/postgresql.png" },
+  { name: "GitHub", image: "/images/github.svg" },
+  { name: "Postman", image: "/images/postman.svg" },
+  { name: "VS Code", image: "/images/visual-studio.png" },
+  { name: "Visual Studio", image: "/images/vs.png" },
+];
 
+const Skills = () => {
   return (
-    <section id="skills" className="skills-section">
-      <div className="container">
-        <h2 className="section-title">Skills</h2>
-        <p className="section-subtitle">Technologies & Tools I use</p>
+    <section className="skills-section" id="skills">
+      <h2 className="skills-title">My <span>Skills</span></h2>
+      <p className="skills-intro">
+        These are the technologies and tools I work with to build robust, scalable, 
+        and efficient web applications.
+      </p>
 
-        <div className="skills-grid">
-          {skills.map((skill, index) => (
-            <div className="skill-card" key={index}>
-              <h3>{skill.category}</h3>
-              <ul>
-                {skill.items.map((item, i) => (
-                  <li key={i}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
+      <div className="skills-grid">
+        {skillsData.map((skill, index) => (
+          <div key={index} className="skill-card">
+            <img src={skill.image} alt={skill.name} className="skill-icon" />
+            <p className="skill-name">{skill.name}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
-}
+};
+
+export default Skills;

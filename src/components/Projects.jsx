@@ -52,7 +52,7 @@ export default function Projects() {
   ];
 
   return (
-    <section id="portfolio" className="projects-section">
+    <section id="projects" className="projects-section">
       <div className="container">
         <h2 className="section-title">Projects</h2>
         <p className="section-subtitle">Some of my highlighted works</p>
