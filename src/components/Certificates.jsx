@@ -4,11 +4,12 @@ export default function Certificates() {
   // Replace the example certificates with your real ones or add download/view links.
   const certificates = [
     {
-      title: "Oracle Certified Java Programmer (example)",
-      issuer: "Oracle",
+      title: "Full Stack Web Development",
+      issuer: "Masai",
       year: "2023",
-      link: "#",
-    },
+      img: "#",
+    }
+    /*,
     {
       title: "Spring Boot Fundamentals (example)",
       issuer: "Coursera",
@@ -20,14 +21,14 @@ export default function Certificates() {
       issuer: "freeCodeCamp",
       year: "2022",
       link: "#",
-    },
+    },*/
   ];
 
   return (
     <section id="certificates" className="certificates-section">
       <div className="container">
         <h2 className="section-title">Certificates</h2>
-        <p className="section-subtitle">Selected certifications & courses</p>
+        <p className="section-subtitle">Certifications & Courses</p>
 
         <div className="cert-grid">
           {certificates.map((c, i) => (
@@ -44,10 +45,6 @@ export default function Certificates() {
             </div>
           ))}
         </div>
-
-        <p style={{ color: "var(--muted)", marginTop: 14 }}>
-          To add real certificates: replace the items in the `certificates` array with your certificate title, issuer, year and the link to the certificate (Drive/credential URL).
-        </p>
       </div>
     </section>
   );

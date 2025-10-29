@@ -22,7 +22,7 @@ const Home = () => {
           </p>
           <div className="hero-actions">
             <a href="#projects" className="cta">View Projects</a>
-            <a href="#contact" className="cta ghost">Contact Me</a>
+            <a href="#contacts" className="cta ghost">Contact Me</a>
             <br />
             {/* Social Icons */}
             <div className="social-icons">
@@ -36,14 +36,14 @@ const Home = () => {
                 <FaEnvelope title="Email" />
               </a>
 
-              <FaFileDownload onClick={() => window.open("/Rounak-Dhatterwal-Resume.pdf", "_blank")} title="Download Resume" />
+              <FaFileDownload onClick={() => window.open("/Rounak_Dhatterwal_Resume.pdf", "_blank")} title="Download Resume" />
             </div>
           </div>
 
           {/* Pop-up Info */}
           {showInfo === "email" && (
             <div className="popup-box">
-              <p>Email: <a href="mailto:rounak@example.com">rounak@example.com</a></p>
+              <p>Email: <a href="mailto:rounakdhatterwal43215@gmail.com">rounakdhatterwal43215@gmail.com</a></p>
             </div>
           )}
         </div>
