@@ -10,6 +10,7 @@ import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import About from "./components/AboutMe";
+import Education from './components/Education';
 
 
 function App() {
@@ -21,9 +22,9 @@ function App() {
       <main>
         <Home />
         <About />
+        <Education />
         <Skills />
         <Projects />
-        <Certificates />
         <Contact />
       </main>
       <Footer />

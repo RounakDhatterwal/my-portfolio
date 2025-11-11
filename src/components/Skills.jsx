@@ -10,12 +10,18 @@ const skillsData = [
   { name: "Postman", image: "/images/postman.png" },
   { name: "VS Code", image: "/images/visual-studio.png" },
   { name: "Visual Studio", image: "/images/vs.png" },
+  { name: "API", image: "/images/restapi.png" },
+  { name: "Jira", image: "/images/jira.png" },
+  //{ name: "Azure", image: "/images/azure.png" },
+  { name: "Json", image: "/images/json.png" },
+  { name: "Docker", image: "/images/docker.png" },
+  { name: "ASP", image: "/images/asp.png" },
+  { name: "GIT", image: "/images/git.png" },
   { name: "HTML5", image: "/images/html.png" },
   { name: "CSS3", image: "/images/css.png" },
-  { name: "API", image: "/images/api.png" },
-  { name: "JavaScript", image: "/images/javascript.png" },
   { name: "Java", image: "/images/java.png" },
-  { name: "Azure", image: "/images/azure.png" }
+  { name: "JavaScript", image: "/images/javascript.png" },
+  //{ name: "SpringBoot", image: "/images/springboot.png" },
 ];
 
 const Skills = () => {
